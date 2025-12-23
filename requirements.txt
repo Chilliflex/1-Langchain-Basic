@@ -1,0 +1,11 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+chromadb
+sentence-transformers
+langchain_huggingface
+langchain_chroma
+langchain-groq
+# validators==0.28.1
+huggingface_hub
